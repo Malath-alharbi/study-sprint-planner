@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Sprint Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>📚 Study Sprint Planner</h1>
+        <p>Create a smart study plan based on your exams and available time.</p>
+    </header>
+
+    <section class="card">
+
+        <h2>Add Subject</h2>
+
+        <div class="form-grid">
+
+            <div class="input-group">
+                <label>Subject Name</label>
+                <input
+                    type="text"
+                    id="subjectName"
+                    placeholder="Database">
+            </div>
+
+            <div class="input-group">
+                <label>Exam Date</label>
+                <input
+                    type="date"
+                    id="examDate">
+            </div>
+
+            <div class="input-group">
+                <label>Number of Chapters</label>
+                <input
+                    type="number"
+                    id="chapters"
+                    min="1"
+                    placeholder="10">
+            </div>
+
+            <div class="input-group">
+                <label>Difficulty</label>
+
+                <select id="difficulty">
+
+                    <option value="Easy">Easy</option>
+
+                    <option value="Medium" selected>
+                        Medium
+                    </option>
+
+                    <option value="Hard">
+                        Hard
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <button id="addBtn">
+            Add Subject
+        </button>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Your Subjects</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Subject</th>
+
+                    <th>Exam</th>
+
+                    <th>Chapters</th>
+
+                    <th>Difficulty</th>
+
+                    <th>Remove</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="subjectTable">
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Study Settings</h2>
+
+        <div class="settings">
+
+            <div class="input-group">
+
+                <label>Study Hours Per Day</label>
+
+                <input
+                    type="number"
+                    id="dailyHours"
+                    min="1"
+                    max="12"
+                    value="3">
+
+            </div>
+
+            <button id="generateBtn">
+                Generate Study Plan
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Your Study Plan</h2>
+
+        <div id="planContainer">
+
+            <p class="empty">
+                No plan generated yet.
+            </p>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
